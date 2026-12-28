@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile Card</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #e9ecef;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+        .profile-card {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            width: 450px;
+            max-width: 90%;
+            padding: 25px;
+            background-color: white;
+            border-radius: 20px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+            transition: transform 0.2s ease;
+        }
+        .profile-card:hover {
+            transform: translateY(-4px);
+        }
+        .photo {
+            width: 90px;
+            height: 90px;
+            background-color: skyblue;
+            color: #003366;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 28px;
+            font-weight: bold;
+            flex-shrink: 0;
+        }
+        .details {
+            margin-left: 25px;
+        }
+        h2 {
+            color: #333;
+            margin: 0 0 10px 0;
+        }
+        p {
+            color: #555;
+            margin: 5px 0;
+            font-size: 15px;
+        }
+    </style>
+</head>
+<body>
+    <div class="profile-card">
+        <div class="photo">NP</div>
+        <div class="details">
+            <h2>Nanhe Kumar Yadav</h2>
+            <p><strong>Roll No:</strong> 23</p>
+            <p><strong>Course:</strong> B.Tech.</p>
+            <p><strong>Email:</strong> ynanhe979@gmail.com</p>
+            <p><strong>Adm. No.:</strong> 2026B15310357</p>
+        </div>
+    </div>
+</body>
+</html>
