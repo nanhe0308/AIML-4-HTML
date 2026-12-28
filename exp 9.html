@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Product Grid</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f5f5f5;
+      padding: 20px;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 24px;
+      color: #333;
+    }
+
+    /* Product grid */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr); /* 4 columns for large screens */
+      gap: 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    /* Product card */
+    .card {
+      background: #fff;
+      border-radius: 8px;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      padding: 16px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 15px rgba(0, 0, 0, 0.15);
+    }
+
+    .card img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 6px;
+      margin-bottom: 10px;
+    }
+
+    .card h3 {
+      font-size: 18px;
+      margin: 8px 0;
+      color: #222;
+    }
+
+    .card p {
+      font-size: 14px;
+      color: #555;
+      margin: 4px 0;
+    }
+
+    .price {
+      font-weight: bold;
+      font-size: 16px;
+      color: #007bff;
+      margin: 10px 0;
+    }
+
+    .btn {
+      background: #007bff;
+      color: #fff;
+      border: none;
+      padding: 10px 14px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 14px;
+      transition: background 0.2s ease;
+    }
+
+    .btn:hover {
+      background: #0056b3;
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 1024px) {
+      .grid {
+        grid-template-columns: repeat(2, 1fr); /* 2 columns for tablets */
+      }
+    }
+
+    @media (max-width: 600px) {
+      .grid {
+        grid-template-columns: 1fr; /* 1 column for mobile */
+      }
+    }
+  </style>
+</head>
+<body>
+  <h2>Responsive Product Grid</h2>
+
+  <div class="grid">
+    <div class="card">
+      <div>
+        <img src="https://via.placeholder.com/200x150" alt="Product 1">
+        <h3>Product 1</h3>
+        <p>High-quality item with great features.</p>
+      </div>
+      <div>
+        <p class="price">₹499</p>
+        <button class="btn">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <div>
+        <img src="https://via.placeholder.com/200x150" alt="Product 2">
+        <h3>Product 2</h3>
+        <p>Durable and stylish for daily use.</p>
+      </div>
+      <div>
+        <p class="price">₹799</p>
+        <button class="btn">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <div>
+        <img src="https://via.placeholder.com/200x150" alt="Product 3">
+        <h3>Product 3</h3>
+        <p>Lightweight and comfortable.</p>
+      </div>
+      <div>
+        <p class="price">₹1,299</p>
+        <button class="btn">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <div>
+        <img src="https://via.placeholder.com/200x150" alt="Product 4">
+        <h3>Product 4</h3>
+        <p>Trendy design with premium quality.</p>
+      </div>
+      <div>
+        <p class="price">₹999</p>
+        <button class="btn">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+  <p>Nanhe Kumar Yadav</p>
+  <p>2026B15310357</p>
+</body>
+</html>
