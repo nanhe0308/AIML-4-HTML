@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-commerce Product Page</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f9fa;
+        }
+        header {
+            background-color: #0056b3;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+            font-size: 22px;
+            font-weight: bold;
+        }
+        .product-card {
+            background-color: white;
+            width: 320px;
+            margin: 30px auto;
+            padding: 15px;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+        }
+        .product-image {
+            width: 100%;
+            height: 220px;
+            object-fit: contain;
+            background-color: #f1f3f5;
+            border-radius: 4px;
+            margin-bottom: 15px;
+        }
+        .product-title {
+            font-size: 18px;
+            font-weight: bold;
+            color: #212529;
+            margin: 0 0 6px 0;
+        }
+        .product-desc {
+            font-size: 13px;
+            color: #6c757d;
+            line-height: 1.4;
+            margin: 0 0 12px 0;
+        }
+        .price-box {
+            margin-bottom: 15px;
+        }
+        .current-price {
+            font-size: 18px;
+            font-weight: bold;
+            color: #28a745;
+            margin-right: 8px;
+        }
+        .old-price {
+            font-size: 14px;
+            color: #adb5bd;
+            text-decoration: line-through;
+        }
+        .add-to-cart-btn {
+            width: 100%;
+            background-color: #0056b3;
+            color: white;
+            border: none;
+            padding: 12px;
+            font-size: 14px;
+            font-weight: bold;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background-color 0.2s ease;
+        }
+        .add-to-cart-btn:hover {
+            background-color: #003d82;
+        }
+        footer {
+            text-align: center;
+            color: #495057;
+            font-size: 14px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        ShopEasy
+    </header>
+
+    <div class="product-card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZDZYY0X9tkGwkJoD2yMP5wAdkkhXxmkHJ0WwMncn5Rw&s=10" alt="Classic Cotton T-Shirt" class="product-image">
+        <h2 class="product-title">Classic Cotton T-Shirt</h2>
+        <p class="product-desc">Soft, breathable cotton. Regular fit. Available in multiple colors.</p>
+        <div class="price-box">
+            <span class="current-price">₹799</span>
+            <span class="old-price">₹1,199</span>
+        </div>
+        <button class="add-to-cart-btn">Add to Cart</button>
+    </div>
+
+    <footer>
+        <p>Nanhe Kumar Yadav</p>
+        <p>2026B15310357</p>
+    </footer>
+</body>
+</html>
